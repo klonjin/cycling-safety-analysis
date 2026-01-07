@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files (large - not versioned)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+*.parquet
+
+# Output files (can be regenerated)
+output/plots/**/*.png
+output/reports/*.txt
+output/data_export/*.json
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!output/plots/matplotlib/.gitkeep
+!output/plots/seaborn/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (for React dashboard)
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env.local
